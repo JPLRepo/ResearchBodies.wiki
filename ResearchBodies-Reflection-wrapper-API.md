@@ -1,4 +1,6 @@
 This reflection wrapper API is used to interface to ResearchBodies.
+You can find the Wrapper Class here:-   
+https://github.com/JPLRepo/ResearchBodies/blob/Dev/API/RBWrapper.cs   
 
 Usage:
 Setup:    
