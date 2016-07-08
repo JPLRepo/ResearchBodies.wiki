@@ -2,8 +2,8 @@ This reflection wrapper API is used to interface to ResearchBodies.
 You can find the Wrapper Class here:-   
 https://github.com/JPLRepo/ResearchBodies/blob/Dev/API/RBWrapper.cs   
 
-Usage:
-Setup:    
+# Usage:
+## Setup:    
 First change the Namespace to your project Namespace.   
 You must initialise the Wrapper before trying to access it by calling:
 ```
@@ -18,11 +18,11 @@ You access the fields and methods of the API by accessing the object eg:
 ```
 RBWrapper.RBactualAPI.enabled
 ```
-The fields available are:   
+## The fields available are:   
 * bool enabled - True if ResearchBodies is enabled in the current save game. Otherwise, False.   
 * Dictionary<CelestialBody, CelestialBodyInfo> CelestialBodies - A dictionary keyed by CelestialBody of CelestialBodyInfo class (defined below).   
 
-The methods available are:
+## The methods available are:
 * bool FoundBody(int scienceReward, CelestialBody bodyFound, out bool withParent, out CelestialBody parentBody) - called when a CelestialBody is intially found. If the body is already found, it will do nothing. 
     * scienceReward is an integer value that is added to the players science total.
     * bodyFound is a reference to the CelestialBody just found.
@@ -32,7 +32,7 @@ The methods available are:
 * bool LaunchResearchPlan(CelestialBody cb) - Start a ResearchPlan for a CelestialBody.   
 * bool StopResearchPlan(CelestialBody cb) - Stop a ResearchPlan for a CelestialBody.
 
-CelestialBodyInfo Class.   
+## CelestialBodyInfo Class.   
 The following fields are part of this class:
 * string body - The name of the Celestial Body.
 * bool isResearch - True if the Celestial Body has been found.
