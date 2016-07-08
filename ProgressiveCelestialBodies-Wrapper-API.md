@@ -1,4 +1,5 @@
 This reflection wrapper API is used by ResearchBodies but can be used by other mods like SCANSat to set the visibility attributes of CelestialBodies.
+If you intend to integrate with ResearchBodies in relation to what bodies have been discovered, etc do NOT use this API, use the RBWrapper API instead.
 
 Usage:
 Setup:    
