@@ -1,4 +1,5 @@
-This reflection wrapper API is used to interface to ResearchBodies.
+This reflection wrapper API is used to interface to ResearchBodies.   
+Before you re-distribute or wish to integrate to this DLL please drop me a PM on the KSP forums, Thanks!   
 You can find the Wrapper Class here:-   
 https://github.com/JPLRepo/ResearchBodies/blob/Dev/API/RBWrapper.cs   
 
