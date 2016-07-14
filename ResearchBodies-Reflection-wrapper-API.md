@@ -36,7 +36,7 @@ RBWrapper.RBactualAPI.enabled
 ## CelestialBodyInfo Class.   
 The following fields are part of this class:
 * string body - The name of the Celestial Body.
-* bool isResearch - True if the Celestial Body has been found.
+* bool isResearched - True if the Celestial Body has been found.
 * int researchState - Percentage state of the research program. 0% - just found, 100% fully researched.
 * bool ignore - True if this Celestial Body is found by default at the start of a game.
 * int priority - Research Priority - Future field - not currently in use.
